@@ -72,8 +72,8 @@ export const experience: Position[] = [
   },
   {
     org: 'BalancedWork',
-    years: '2023–24',
-    roles: [{ title: 'Co-founder & CTO', dates: 'Nov 2023 – May 2024' }],
+    years: '2023–25',
+    roles: [{ title: 'Co-founder & CTO', dates: 'Nov 2023 – May 2025' }],
     summary:
       'Built an application that ingested calendar, organizational and related data to recommend ways to improve team relationships and hybrid work schedules.',
   },
